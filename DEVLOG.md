@@ -4,6 +4,16 @@
 
 Follow the development of GameConflux as we work toward a unified gaming experience.
 
+## December 19, 2026 — Smarter Discovery, Smoother Game Management
+
+- Introduced Advanced Search for finding games by title, developer and publisher.
+- Simplified library filters and navigation, with improved Favorites management.
+- Made further progress toward installing and managing games without unnecessary launcher switching.
+- Improved how GameConflux handles duplicate copies, installed-game detection and library refreshes.
+- Refined game recommendations and strengthened safeguards around game removal.
+
+Recent private testing has shown encouraging progress across several storefronts. The latest preview is ready for further Windows testing as development continues.
+
 ## December 15, 2026 — Expanding Compatibility
 
 - Continued development of cross-platform game installation and management, where supported.
